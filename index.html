@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Iker Emiliano Garcia Barrera — Hardware Systems Engineer</title>
+<title>Iker Emiliano Garcia Barrera — Power Electronics &amp; Motor Drives</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -660,9 +660,9 @@
 <div class="wrap">
 
   <header>
-    <div class="eyebrow"><span class="dot"></span>AVAILABLE FOR PLATFORM / SYSTEM HARDWARE ROLES</div>
+    <div class="eyebrow"><span class="dot"></span>OPEN TO POWER ELECTRONICS / EV HARDWARE INTERNSHIPS</div>
     <h1 class="name">Iker Emiliano Garcia Barrera</h1>
-    <div class="role">Hardware Systems <span>·</span> FPGA &amp; Embedded <span>·</span> PCB Design</div>
+    <div class="role">Power Electronics <span>·</span> Motor Drives &amp; Control <span>·</span> PCB Design</div>
 
     <div class="contact-row">
       <span>
@@ -697,7 +697,7 @@
   <section id="overview">
     <div class="pin-label"><span class="pin-square"></span>overview</div>
     <div class="summary">
-      <p>Electronics engineering student <strong>(7th semester, UAA)</strong> building toward complete hardware systems — not isolated pieces. Designed and routed boards from schematic to fabrication-ready Gerbers — an <strong>ARM Cortex-M platform</strong>, a <strong>hot-swap eFuse</strong>, closed-loop PID control, and a family of adjustable power supplies — validated end-to-end in LTspice, KiCad, and COMSOL thermal FEM — and deployed a production hardware/firmware/software safety-interlock system running at a food manufacturing plant. Computer-architecture depth (RISC-V CPU components, IEEE-754 arithmetic units) still shows up in how I approach hardware, though it's supporting evidence now, not the focus. Strong background in debugging at both hardware and software levels using waveform analysis and low-level tools. Focused on platform and system hardware roles — owning the full stack: firmware, power, and software working together.</p>
+      <p>Electronics engineering student <strong>(7th semester, UAA, GPA 9.5/10)</strong> focused on <strong>power electronics and motor drives</strong> for electric and automotive systems. This semester: a <strong>three-phase inverter</strong> (STM32 sine-PWM with hardware dead-time, IR2110 gate drivers, opto-isolation) verified on a prototype, and an <strong>analog state-observer position controller</strong> for a DC motor, built and running. I design power boards end to end — LTspice, KiCad, COMSOL thermal FEM — and mark every result as calculated, simulated, or measured. Also deployed a production hardware/firmware/software safety-interlock system at a food manufacturing plant.</p>
     </div>
   </section>
 
@@ -710,8 +710,16 @@
         <div class="skill-content">KiCad (schematic capture, 2-layer routing, ground pours), LTspice, COMSOL thermal FEM, Multisim — fabrication-ready Gerbers across ARM, power-electronics, and analog boards</div>
       </div>
       <div class="skill-box">
+        <div class="skill-label">Power &amp; Motor Drives</div>
+        <div class="skill-content">Three-phase inverters, SPWM, complementary PWM with dead-time, IR2110 gate drive, opto-isolation, SCR / buck / Class-D stages, hot-swap protection</div>
+      </div>
+      <div class="skill-box">
+        <div class="skill-label">Control Systems</div>
+        <div class="skill-content">State-space design, pole placement (Ackermann), full-order observers, analog PID with op-amps, motor characterization, MATLAB / Python</div>
+      </div>
+      <div class="skill-box">
         <div class="skill-label">Embedded Systems</div>
-        <div class="skill-content">STM32, FreeRTOS, RFID, ARM Cortex-M4</div>
+        <div class="skill-content">STM32 (F4, H5), FreeRTOS, SPI / I2C drivers, Orange Pi / Raspberry Pi, ARM Cortex-M4</div>
       </div>
       <div class="skill-box">
         <div class="skill-label">Programming</div>
@@ -721,15 +729,7 @@
         <div class="skill-label">Tools &amp; Debug</div>
         <div class="skill-content">Git, GTKWave, OpenOCD, GDB, COMSOL, Linux (CLI, Bash)</div>
       </div>
-      <div class="skill-box">
-        <div class="skill-label">HDL &amp; FPGA</div>
-        <div class="skill-content">Verilog (RTL Design), VHDL, Xilinx (ISE), Gowin EDA, Amaranth HDL</div>
-      </div>
-      <div class="skill-box">
-        <div class="skill-label">Verification</div>
-        <div class="skill-content">Testbench-driven RTL verification, waveform-based debug (GTKWave), reference test ROMs (blargg CPU tests)</div>
-      </div>
-    </div>
+</div>
   </section>
 
   <!-- ================= EDUCATION ================= -->
@@ -740,7 +740,7 @@
         <div class="edu-header">Bachelor of Science in Electronics Engineering</div>
         <div class="edu-detail">Universidad Autónoma de Aguascalientes (UAA)</div>
       </div>
-      <div class="edu-detail">7th Semester · GPA 9.5/10 · <a class="cert-link" href="images/cambridge-b2-certificate.png" target="_blank" rel="noopener">Cambridge English B2 Certified</a></div>
+      <div class="edu-detail">7th Semester · GPA 9.5/10 · Excellence awards (5th &amp; 6th semester) · <a class="cert-link" href="images/cambridge-b2-certificate.png" target="_blank" rel="noopener">Cambridge English B2 Certified</a></div>
     </div>
   </section>
 
@@ -749,15 +749,83 @@
     <div class="pin-label"><span class="pin-square"></span>key projects</div>
 
     <div class="project featured">
+      <div class="featured-badge"><span class="pulse-dot"></span>Featured — Prototype Verified</div>
+      <div class="module-tag">module: three_phase_inverter</div>
+      <div class="featured-split">
+        <div class="featured-text">
+          <div class="project-title">Three-Phase Inverter for Motor Drive</div>
+          <div class="project-tech">STM32H5 / IR2110 / HCPL opto-isolation / KiCad</div>
+          <a class="project-link" href="https://github.com/IKGB105/Three-Phase-Inverter" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            github.com/IKGB105/Three-Phase-Inverter
+          </a>
+          <div class="project-desc">Team project (with <a href="https://github.com/DasReyxr" target="_blank" rel="noopener">Orlando Contreras</a> and <a href="https://github.com/Gyonyu" target="_blank" rel="noopener">Kevin Lara</a>): a DC-to-three-phase inverter for an electric machines course. The STM32H5's advanced timer generates sine-PWM from a lookup table on three complementary channel pairs with hardware dead-time, driving IR2110 half-bridge drivers behind optocoupler isolation. We hit shoot-through on the first prototype and fixed it before scaling from one phase leg to all three. I finished the schematic and routed the power board, power planes and high-current paths included.</div>
+          <div class="milestone-list">
+            <div class="done">Single phase leg, then full three-phase bridge, working on a protoboard prototype</div>
+            <div class="done">Shoot-through found and fixed on the prototype</div>
+            <div class="done">Schematic complete; PCB routed and DRC-clean</div>
+            <div class="next">Tested without load so far; PCB not yet fabricated</div>
+          </div>
+        </div>
+        <div class="featured-media featured-media-compact">
+          <div class="render-grid">
+            <figure>
+              <img src="images/inverter-pcb-3d.jpg" alt="3D render of the three-phase inverter PCB">
+              <figcaption>KiCad — PCB 3D render</figcaption>
+            </figure>
+            <figure>
+              <img src="images/inverter-schematic.jpg" alt="Schematic of the three-phase inverter with STM32, IR2110 drivers and optocouplers">
+              <figcaption>KiCad — schematic</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="project featured">
+      <div class="featured-badge"><span class="pulse-dot"></span>Featured — Built &amp; Running</div>
+      <div class="module-tag">module: motor_state_observer</div>
+      <div class="featured-split">
+        <div class="featured-text">
+          <div class="project-title">Analog Motor Position Mirroring — State Observer</div>
+          <div class="project-tech">Op-amps / State-space control / KiCad</div>
+          <a class="project-link" href="https://github.com/IKGB105/Analog-Motor-Position-Mirroring" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            github.com/IKGB105/Analog-Motor-Position-Mirroring
+          </a>
+          <div class="project-desc">Team project (with <a href="https://github.com/DasReyxr" target="_blank" rel="noopener">Orlando Contreras</a> and <a href="https://github.com/Gyonyu" target="_blank" rel="noopener">Kevin Lara</a>): a DC motor copies the angle of a reference potentiometer. State feedback by pole placement plus a full-order observer, built entirely from op-amps, estimates the motor's velocity from position alone, so no tachometer is needed; a complementary transistor stage drives the motor. I characterized the motor to get the plant model and did the control calculations; the team built the protoboard version, we designed the PCB together, and I soldered the board.</div>
+          <div class="milestone-list">
+            <div class="done">Motor characterized and plant model identified</div>
+            <div class="done">Pole placement and observer gains calculated (Ackermann), checked in simulation</div>
+            <div class="done">System tracking the reference in real time (demo video in the repo)</div>
+            <div class="done">PCB designed as a team, made in-house; I soldered it</div>
+          </div>
+        </div>
+        <div class="featured-media featured-media-compact">
+          <div class="render-grid">
+            <figure>
+              <img src="images/motor-observer-pcb-3d.jpg" alt="3D render of the analog state-observer motor controller PCB">
+              <figcaption>KiCad — PCB 3D render</figcaption>
+            </figure>
+            <figure>
+              <img src="images/motor-observer-schematic.jpg" alt="Schematic of the op-amp state observer and controller">
+              <figcaption>KiCad — schematic</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="project featured">
       <div class="featured-badge"><span class="pulse-dot"></span>Featured — Fab-Ready</div>
       <div class="module-tag">module: arm_vaquita_pcb</div>
       <div class="featured-split">
         <div class="featured-text">
           <div class="project-title">ARM Processor PCB Design</div>
           <div class="project-tech">KiCad</div>
-          <a class="project-link" href="https://github.com/IKGB105/PCB-ARM-Kicad" target="_blank" rel="noopener">
+          <a class="project-link" href="https://github.com/IKGB105/STM32F446-Bovine-DevBoard" target="_blank" rel="noopener">
             <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-            github.com/IKGB105/PCB-ARM-Kicad
+            github.com/IKGB105/STM32F446-Bovine-DevBoard
           </a>
           <div class="project-desc">Designed and routed a 2-layer PCB around an ARM Cortex-M MCU (QFP package), from schematic capture through final routing. Board includes a USB connector for power and programming, 4 user pushbuttons plus a dedicated reset, 8 status LEDs, and expansion headers for BOOT mode selection, a camera interface, and general I/O. Used a ground pour across the stackup to keep return paths short on a design that doesn't have the luxury of a dedicated internal ground plane — fully routed with fabrication-ready Gerbers and drill files.</div>
         </div>
@@ -872,6 +940,63 @@
       <div class="project card card-media">
         <button class="project-head" type="button" aria-expanded="false">
           <div class="project-head-text">
+            <div class="featured-badge"><span class="pulse-dot"></span>Featured — Link Working</div>
+            <div class="module-tag">module: nrf905_rf_link</div>
+            <div class="project-title">nRF905 RF Transceiver — 915 MHz Link</div>
+            <div class="project-tech">KiCad / openEMS / Orange Pi (SPI)</div>
+          </div>
+          <div class="project-head-thumb"><img src="images/nrf905-pcb-3d.jpg" alt=""></div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="project-more">
+          <div class="project-more-inner">
+            <a class="project-link" href="https://github.com/IKGB105/NRF905" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              github.com/IKGB105/NRF905
+            </a>
+            <div class="project-desc">Team project (with <a href="https://github.com/DasReyxr" target="_blank" rel="noopener">Orlando Contreras</a> and <a href="https://github.com/Gyonyu" target="_blank" rel="noopener">Kevin Lara</a>): an RF board around the Nordic nRF905 (433/868/915 MHz) with a loop-antenna L/C matching network, simulated as S-parameters in openEMS. I wrote the SPI driver on an Orange Pi and tested the boards, then pushed the link until it streamed the Bad Apple video from one board to the other.</div>
+            <div class="milestone-list">
+              <div class="done">Boards assembled and talking over SPI from an Orange Pi</div>
+              <div class="done">TX/RX test scripts for the 915 MHz band</div>
+              <div class="done">Bad Apple video streamed over the RF link</div>
+            </div>
+            <img class="project-img" src="images/nrf905-pcb-3d.jpg" alt="3D render of the nRF905 RF transceiver PCB">
+          </div>
+        </div>
+      </div>
+      <div class="project card card-media">
+        <button class="project-head" type="button" aria-expanded="false">
+          <div class="project-head-text">
+            <div class="featured-badge"><span class="pulse-dot"></span>Featured — Working Demo</div>
+            <div class="module-tag">module: robotic_arm_vision</div>
+            <div class="project-title">Robotic Arm Controlled by Vision</div>
+            <div class="project-tech">Orange Pi 4 Pro / MediaPipe / Python</div>
+          </div>
+          <div class="project-head-thumb"><img src="images/robotic-arm-vision.jpg" alt=""></div>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="project-more">
+          <div class="project-more-inner">
+            <a class="project-link" href="https://github.com/IKGB105/OPI-Robotic-Arm-Control-Vision" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              github.com/IKGB105/OPI-Robotic-Arm-Control-Vision
+            </a>
+            <div class="project-desc">Team project: a 4-servo arm copies your arm in real time, with no glove or sensors. A phone streams video over USB to an Orange Pi 4 Pro (RK3588) and MediaPipe finds pose and hand landmarks. I wrote the vision math: vectors and dot products for shoulder and elbow angles, shoulder-line rotation for the base, and thumb–index distance for the gripper.</div>
+            <div class="milestone-list">
+              <div class="done">Real-time mirroring of shoulder, elbow, base and gripper</div>
+              <div class="done">Picks whichever arm the camera sees best</div>
+              <div class="done">Live preview in any browser on the network</div>
+            </div>
+            <img class="project-img" src="images/robotic-arm-vision.jpg" alt="The robotic arm copying a person's arm, with the pose landmarks drawn on the camera view">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="featured-duo">
+      <div class="project card card-media">
+        <button class="project-head" type="button" aria-expanded="false">
+          <div class="project-head-text">
             <div class="featured-badge"><span class="pulse-dot"></span>Featured — Completed</div>
             <div class="module-tag">module: power_electronics_pcbs</div>
             <div class="project-title">Power Electronics PCBs</div>
@@ -963,7 +1088,7 @@
               <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
               github.com/IKGB105/LM2596-Adjustable-Buck-Converter
             </a>
-      <div class="project-desc">Companion project to the LM317 supply, built mainly for hands-on KiCad layout practice (trace sizing, ground-plane strategy, via stitching) before moving into multiphase VRM work. A COMSOL thermal sweep across the full adjustable range found the real thermal limit wasn't the regulator IC — it was the catch diode, exceeding its rated junction temperature at the low-output-voltage extreme. Root-caused to an isolated ground via at the diode's anode; fix proposed, not yet built.</div>
+      <div class="project-desc">Companion project to the LM317 supply, built mainly for hands-on KiCad layout practice (trace sizing, ground-plane strategy, via stitching). A COMSOL thermal sweep across the full adjustable range found the real thermal limit wasn't the regulator IC — it was the catch diode, exceeding its rated junction temperature at the low-output-voltage extreme. Root-caused to an isolated ground via at the diode's anode; fix proposed, not yet built.</div>
         </div>
       </div>
     </div>
