@@ -4,24 +4,34 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Iker Emiliano Garcia Barrera — Power Electronics &amp; Motor Drives</title>
+<meta name="description" content="Electronics engineering student (UAA) focused on power electronics and motor drives for EV and automotive systems: three-phase inverter, state-observer motor control, PCB design with LTspice, KiCad and COMSOL.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ikgb105.github.io/">
+<meta property="og:title" content="Iker Emiliano Garcia Barrera — Power Electronics &amp; Motor Drives">
+<meta property="og:description" content="Three-phase inverter, state-observer motor control, power PCBs validated in LTspice, KiCad and COMSOL. Open to EV / power electronics internships.">
+<meta property="og:image" content="https://ikgb105.github.io/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f8f5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 
   :root{
-    --bg: #0d1410;
-    --bg-panel: #131c17;
-    --bg-panel-2: #0f1713;
-    --border: #24322b;
-    --border-bright: #384a3f;
-    --copper: #c17f4a;
-    --copper-bright: #e2a26c;
-    --signal: #6fffb0;
-    --signal-dim: #3d7a5c;
-    --text: #eef1ec;
-    --text-dim: #93a49a;
-    --text-faint: #5f6f66;
+    --bg: #f6f8f5;
+    --bg-panel: #ffffff;
+    --bg-panel-2: #f0f4f1;
+    --border: #dbe3dd;
+    --border-bright: #b9c7bd;
+    --copper: #b0652b;
+    --copper-bright: #a35a22;
+    --signal: #11875a;
+    --signal-dim: #8cc5a8;
+    --text: #17201b;
+    --text-dim: #4c5a52;
+    --text-faint: #7a877f;
   }
 
   *{margin:0;padding:0;box-sizing:border-box;}
@@ -30,8 +40,8 @@
 
   body{
     background:
-      radial-gradient(ellipse 900px 500px at 15% -10%, rgba(193,127,74,0.08), transparent),
-      radial-gradient(ellipse 700px 600px at 100% 20%, rgba(111,255,176,0.05), transparent),
+      radial-gradient(ellipse 900px 500px at 15% -10%, rgba(176,101,43,0.07), transparent),
+      radial-gradient(ellipse 700px 600px at 100% 20%, rgba(17,135,90,0.05), transparent),
       var(--bg);
     color:var(--text);
     font-family:'Inter', sans-serif;
@@ -43,7 +53,7 @@
   .cert-link{text-decoration:underline dotted; text-underline-offset:3px;}
   .cert-link:hover{color:var(--copper);}
 
-  ::selection{background:var(--copper); color:#0d1410;}
+  ::selection{background:var(--copper); color:#ffffff;}
 
   .wrap{max-width:920px; margin:0 auto; padding:0 28px; position:relative; z-index:1;}
 
@@ -90,7 +100,7 @@
     perspective:1400px;
     pointer-events:none;
     z-index:0;
-    opacity:0.32;
+    opacity:0.10;
     -webkit-mask-image: radial-gradient(circle at 50% 50%, black 40%, transparent 74%);
     mask-image: radial-gradient(circle at 50% 50%, black 40%, transparent 74%);
   }
@@ -322,7 +332,7 @@
     font-family:'JetBrains Mono', monospace;
     font-size:10.5px;
     color:var(--signal);
-    background:rgba(111,255,176,0.07);
+    background:rgba(17,135,90,0.07);
     border:1px solid var(--signal-dim);
     padding:3px 9px;
     margin-bottom:12px;
@@ -445,11 +455,16 @@
   .project.featured{
     border:1px solid var(--signal-dim);
     background:
-      linear-gradient(180deg, rgba(111,255,176,0.05), transparent 40%),
+      linear-gradient(180deg, rgba(17,135,90,0.05), transparent 40%),
       var(--bg-panel);
     position:relative;
     padding-top:24px;
   }
+  .seeking{margin:14px 0 0; font-size:15px; color:var(--text-dim); max-width:640px; line-height:1.5;}
+  .seeking strong{color:var(--copper-bright); font-weight:600;}
+  .project-video{width:100%; display:block; border:1px solid var(--border); border-radius:4px; background:#000;}
+  .more-link{display:inline-block; margin-top:22px; font-family:"JetBrains Mono",monospace; font-size:13px; color:var(--signal); text-decoration:none; border-bottom:1px solid var(--signal-dim);}
+  .more-link:hover{color:var(--copper);}
   .featured-badge{
     display:inline-flex; align-items:center; gap:7px;
     font-family:'JetBrains Mono', monospace;
@@ -569,7 +584,7 @@
   .featured-duo .project.card{
     border:1px solid var(--signal-dim);
     background:
-      linear-gradient(180deg, rgba(111,255,176,0.05), transparent 40%),
+      linear-gradient(180deg, rgba(17,135,90,0.05), transparent 40%),
       var(--bg-panel);
   }
   .featured-duo .project.card .featured-badge{ margin-bottom:10px; }
@@ -663,15 +678,12 @@
     <div class="eyebrow"><span class="dot"></span>OPEN TO POWER ELECTRONICS / EV HARDWARE INTERNSHIPS</div>
     <h1 class="name">Iker Emiliano Garcia Barrera</h1>
     <div class="role">Power Electronics <span>·</span> Motor Drives &amp; Control <span>·</span> PCB Design</div>
+    <div class="seeking"><strong>Looking for:</strong> power electronics, EV and automotive hardware internships in 2027 · open to relocating.</div>
 
     <div class="contact-row">
       <span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
         Aguascalientes, Mexico
-      </span>
-      <span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        
       </span>
       <a href="mailto:ikergarcia450@gmail.com">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
@@ -749,7 +761,7 @@
     <div class="pin-label"><span class="pin-square"></span>key projects</div>
 
     <div class="project featured">
-      <div class="featured-badge"><span class="pulse-dot"></span>Featured — Prototype Verified</div>
+      <div class="featured-badge"><span class="pulse-dot"></span>Prototype Verified</div>
       <div class="module-tag">module: three_phase_inverter</div>
       <div class="featured-split">
         <div class="featured-text">
@@ -783,7 +795,7 @@
     </div>
 
     <div class="project featured">
-      <div class="featured-badge"><span class="pulse-dot"></span>Featured — Built &amp; Running</div>
+      <div class="featured-badge"><span class="pulse-dot"></span>Built &amp; Running</div>
       <div class="module-tag">module: motor_state_observer</div>
       <div class="featured-split">
         <div class="featured-text">
@@ -808,8 +820,8 @@
               <figcaption>KiCad — PCB 3D render</figcaption>
             </figure>
             <figure>
-              <img src="images/motor-observer-schematic.jpg" alt="Schematic of the op-amp state observer and controller">
-              <figcaption>KiCad — schematic</figcaption>
+              <video class="project-video" src="images/motor-observer-demo.mp4" poster="images/motor-observer-demo-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Demo: the motor follows the reference potentiometer in real time"></video>
+              <figcaption>Demo — motor tracking the reference</figcaption>
             </figure>
           </div>
         </div>
@@ -817,63 +829,7 @@
     </div>
 
     <div class="project featured">
-      <div class="featured-badge"><span class="pulse-dot"></span>Featured — Fab-Ready</div>
-      <div class="module-tag">module: arm_vaquita_pcb</div>
-      <div class="featured-split">
-        <div class="featured-text">
-          <div class="project-title">ARM Processor PCB Design</div>
-          <div class="project-tech">KiCad</div>
-          <a class="project-link" href="https://github.com/IKGB105/STM32F446-Bovine-DevBoard" target="_blank" rel="noopener">
-            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-            github.com/IKGB105/STM32F446-Bovine-DevBoard
-          </a>
-          <div class="project-desc">Designed and routed a 2-layer PCB around an ARM Cortex-M MCU (QFP package), from schematic capture through final routing. Board includes a USB connector for power and programming, 4 user pushbuttons plus a dedicated reset, 8 status LEDs, and expansion headers for BOOT mode selection, a camera interface, and general I/O. Used a ground pour across the stackup to keep return paths short on a design that doesn't have the luxury of a dedicated internal ground plane — fully routed with fabrication-ready Gerbers and drill files.</div>
-        </div>
-        <div class="featured-media">
-          <img class="project-img" src="images/pcb-arm-render.jpg" alt="3D render of the routed ARM processor PCB, showing the MCU, headers, buttons, and LEDs">
-        </div>
-      </div>
-    </div>
-
-    <div class="project featured">
-      <div class="featured-badge"><span class="pulse-dot"></span>Featured — Design Complete</div>
-      <div class="module-tag">module: lm317_power_supply</div>
-      <div class="featured-split">
-        <div class="featured-text">
-          <div class="project-title">Adjustable LM317 Power Supply — SPICE, PCB &amp; Thermal FEM</div>
-          <div class="project-tech">LTspice / KiCad / COMSOL Multiphysics</div>
-          <a class="project-link" href="https://github.com/IKGB105/LM317-Adjustable-PowerSupply" target="_blank" rel="noopener">
-            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-            github.com/IKGB105/LM317-Adjustable-PowerSupply
-          </a>
-          <div class="project-desc">Full power-supply design loop documented as an honest engineering logbook: LTspice simulation of the adjustable topology, KiCad PCB layout, and a COMSOL thermal FEM study of the regulator's worst-case junction temperature that drove two rounds of heatsink selection. The simulation step caught a real 76mV arithmetic error in an earlier hand calculation before it propagated into the thermal analysis. Getting the COMSOL model right took a few real rounds of debugging: flattening the imported STEP file's nested assembly, removing a defective component solid, building an explicit thermal contact pair between the regulator and its heatsink, and fixing a heat-source unit mismatch — twice.</div>
-          <div class="milestone-list">
-            <div class="done">LTspice topology simulated and cross-checked against hand calculations</div>
-            <div class="done">KiCad PCB routed, ERC/DRC clean</div>
-            <div class="done">COMSOL thermal FEM: worst-case T_J narrowed to ~19°C over the LM317's rated max</div>
-            <div class="done">Current-derating curve from a 10-point parametric sweep — θ_JA empirically constant within 2.4% across the operating range</div>
-          </div>
-        </div>
-        <div class="featured-media featured-media-compact">
-          <div class="render-grid">
-            <figure>
-              <img src="images/lm317-ltspice-schematic.png" alt="LTspice schematic of the adjustable LM317 topology">
-              <figcaption>LTspice — schematic</figcaption>
-            </figure>
-            <figure>
-              <img src="images/lm317-pcb-3d.png" alt="3D render of the LM317 power supply PCB">
-              <figcaption>KiCad — PCB 3D render</figcaption>
-            </figure>
-            <figure>
-              <img src="images/lm317-comsol-thermal.png" alt="COMSOL thermal FEM result showing the LM317 and heatsink temperature distribution">
-              <figcaption>COMSOL — thermal result</figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="project featured">
-      <div class="featured-badge"><span class="pulse-dot"></span>Featured — Design Complete</div>
+      <div class="featured-badge"><span class="pulse-dot"></span>Design Complete</div>
       <div class="module-tag">module: efuse_ltc4215_hotswap</div>
       <div class="featured-split">
         <div class="featured-text">
@@ -914,7 +870,7 @@
     </div>
 
     <div class="project featured">
-      <div class="featured-badge"><span class="pulse-dot"></span>Featured — Deployed in Production</div>
+      <div class="featured-badge"><span class="pulse-dot"></span>Deployed in Production</div>
       <div class="module-tag">module: iot_safety_interlock</div>
       <div class="featured-split">
         <div class="featured-text">
@@ -940,7 +896,7 @@
       <div class="project card card-media">
         <button class="project-head" type="button" aria-expanded="false">
           <div class="project-head-text">
-            <div class="featured-badge"><span class="pulse-dot"></span>Featured — Link Working</div>
+            <div class="featured-badge"><span class="pulse-dot"></span>Link Working</div>
             <div class="module-tag">module: nrf905_rf_link</div>
             <div class="project-title">nRF905 RF Transceiver — 915 MHz Link</div>
             <div class="project-tech">KiCad / openEMS / Orange Pi (SPI)</div>
@@ -967,7 +923,7 @@
       <div class="project card card-media">
         <button class="project-head" type="button" aria-expanded="false">
           <div class="project-head-text">
-            <div class="featured-badge"><span class="pulse-dot"></span>Featured — Working Demo</div>
+            <div class="featured-badge"><span class="pulse-dot"></span>Working Demo</div>
             <div class="module-tag">module: robotic_arm_vision</div>
             <div class="project-title">Robotic Arm Controlled by Vision</div>
             <div class="project-tech">Orange Pi 4 Pro / MediaPipe / Python</div>
@@ -993,11 +949,68 @@
       </div>
     </div>
 
+    <div class="project featured">
+      <div class="featured-badge"><span class="pulse-dot"></span>Design Complete</div>
+      <div class="module-tag">module: lm317_power_supply</div>
+      <div class="featured-split">
+        <div class="featured-text">
+          <div class="project-title">Adjustable LM317 Power Supply — SPICE, PCB &amp; Thermal FEM</div>
+          <div class="project-tech">LTspice / KiCad / COMSOL Multiphysics</div>
+          <a class="project-link" href="https://github.com/IKGB105/LM317-Adjustable-PowerSupply" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            github.com/IKGB105/LM317-Adjustable-PowerSupply
+          </a>
+          <div class="project-desc">Full power-supply design loop documented as an honest engineering logbook: LTspice simulation of the adjustable topology, KiCad PCB layout, and a COMSOL thermal FEM study of the regulator's worst-case junction temperature that drove two rounds of heatsink selection. The simulation step caught a real 76mV arithmetic error in an earlier hand calculation before it propagated into the thermal analysis. Getting the COMSOL model right took a few real rounds of debugging: flattening the imported STEP file's nested assembly, removing a defective component solid, building an explicit thermal contact pair between the regulator and its heatsink, and fixing a heat-source unit mismatch — twice.</div>
+          <div class="milestone-list">
+            <div class="done">LTspice topology simulated and cross-checked against hand calculations</div>
+            <div class="done">KiCad PCB routed, ERC/DRC clean</div>
+            <div class="done">COMSOL thermal FEM: worst-case T_J narrowed to ~19°C over the LM317's rated max</div>
+            <div class="done">Current-derating curve from a 10-point parametric sweep — θ_JA empirically constant within 2.4% across the operating range</div>
+          </div>
+        </div>
+        <div class="featured-media featured-media-compact">
+          <div class="render-grid">
+            <figure>
+              <img src="images/lm317-ltspice-schematic.png" alt="LTspice schematic of the adjustable LM317 topology">
+              <figcaption>LTspice — schematic</figcaption>
+            </figure>
+            <figure>
+              <img src="images/lm317-pcb-3d.png" alt="3D render of the LM317 power supply PCB">
+              <figcaption>KiCad — PCB 3D render</figcaption>
+            </figure>
+            <figure>
+              <img src="images/lm317-comsol-thermal.png" alt="COMSOL thermal FEM result showing the LM317 and heatsink temperature distribution">
+              <figcaption>COMSOL — thermal result</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="project featured">
+      <div class="featured-badge"><span class="pulse-dot"></span>Fab-Ready</div>
+      <div class="module-tag">module: arm_vaquita_pcb</div>
+      <div class="featured-split">
+        <div class="featured-text">
+          <div class="project-title">ARM Processor PCB Design</div>
+          <div class="project-tech">KiCad</div>
+          <a class="project-link" href="https://github.com/IKGB105/STM32F446-Bovine-DevBoard" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            github.com/IKGB105/STM32F446-Bovine-DevBoard
+          </a>
+          <div class="project-desc">Designed and routed a 2-layer PCB around an ARM Cortex-M MCU (QFP package), from schematic capture through final routing. Board includes a USB connector for power and programming, 4 user pushbuttons plus a dedicated reset, 8 status LEDs, and expansion headers for BOOT mode selection, a camera interface, and general I/O. Used a ground pour across the stackup to keep return paths short on a design that doesn't have the luxury of a dedicated internal ground plane — fully routed with fabrication-ready Gerbers and drill files.</div>
+        </div>
+        <div class="featured-media">
+          <img class="project-img" src="images/pcb-arm-render.jpg" alt="3D render of the routed ARM processor PCB, showing the MCU, headers, buttons, and LEDs">
+        </div>
+      </div>
+    </div>
+
     <div class="featured-duo">
       <div class="project card card-media">
         <button class="project-head" type="button" aria-expanded="false">
           <div class="project-head-text">
-            <div class="featured-badge"><span class="pulse-dot"></span>Featured — Completed</div>
+            <div class="featured-badge"><span class="pulse-dot"></span>Completed</div>
             <div class="module-tag">module: power_electronics_pcbs</div>
             <div class="project-title">Power Electronics PCBs</div>
             <div class="project-tech">KiCad / LTspice / STM32</div>
@@ -1045,7 +1058,7 @@
       <div class="project card card-media">
         <button class="project-head" type="button" aria-expanded="false">
           <div class="project-head-text">
-            <div class="featured-badge"><span class="pulse-dot"></span>Featured — Flying</div>
+            <div class="featured-badge"><span class="pulse-dot"></span>Flying</div>
             <div class="module-tag">module: ik_dron</div>
             <div class="project-title">IK-Dron — 5&quot; FPV Racing Drone</div>
             <div class="project-tech">BetaFlight / SpeedyBee F405 V4</div>
@@ -1160,26 +1173,6 @@
     <div class="project card">
       <button class="project-head" type="button" aria-expanded="false">
         <div class="project-head-text">
-          <div class="module-tag">module: riscv_cpu_top</div>
-          <div class="project-title">RISC-V CPU Architecture Model</div>
-          <div class="project-tech">Python / Amaranth HDL &amp; Verilog</div>
-        </div>
-        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-      <div class="project-more">
-        <div class="project-more-inner">
-      <a class="project-link" href="https://github.com/IKGB105/RISC-V-CPU-Designs" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-              github.com/IKGB105/RISC-V-CPU-Designs
-            </a>
-      <div class="project-desc">Designed and implemented a RISC-V architecture model with full instruction decode logic (opcode, registers, immediates). Implemented core datapath components including a 32-bit ALU, dual-port RegisterFile (32×32), control unit, and instruction decoder. Debugged datapath and control inconsistencies using waveform analysis (GTKWave), isolating timing and logic errors across multiple test cases. Validated instruction execution through structured testbenches and simulation-driven verification.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="project card">
-      <button class="project-head" type="button" aria-expanded="false">
-        <div class="project-head-text">
           <div class="module-tag">module: rtos_embedded_ll</div>
           <div class="project-title">Embedded Systems &amp; Low-Level Programming</div>
           <div class="project-tech">ARM Cortex-M4 Assembly &amp; C/C++ / FreeRTOS / STM32</div>
@@ -1192,195 +1185,42 @@
         </div>
       </div>
     </div>
-
-    <div class="project card">
-      <button class="project-head" type="button" aria-expanded="false">
-        <div class="project-head-text">
-          <div class="module-tag">module: outsider_ai_fix</div>
-          <div class="project-title">Outsider — Blackstar Amp Control (AI-Assisted Fork)</div>
-          <div class="project-tech">Python / PyQt5 / PyUSB</div>
-        </div>
-        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-      <div class="project-more">
-        <div class="project-more-inner">
-      <a class="project-link" href="https://github.com/IKGB105/Outsider-AI-FIX" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-              github.com/IKGB105/Outsider-AI-FIX
-            </a>
-      <div class="project-desc">AI-assisted round of bug fixes and feature completions on a Linux GUI for controlling Blackstar ID-series guitar amplifiers over USB, forked from Jonathan Underwood's original. Validated amplifier front-panel control, effects, preset save/restore, and full 128-preset backup/restore against a real Blackstar ID:15 TVP over the reverse-engineered USB protocol.</div>
-      <img class="project-img" src="images/outsider-screenshot.png" alt="Outsider amp control GUI screenshot">
-        </div>
-      </div>
     </div>
+    <a class="more-link" href="https://github.com/IKGB105?tab=repositories" target="_blank" rel="noopener">More projects on GitHub →</a>
 
-    <div class="project card">
-      <button class="project-head" type="button" aria-expanded="false">
-        <div class="project-head-text">
-          <div class="module-tag">module: fp32_alu</div>
-          <div class="project-title">IEEE-754 Floating-Point Calculator</div>
-          <div class="project-tech">VHDL / Xilinx Synthesis</div>
-        </div>
-        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-      <div class="project-more">
-        <div class="project-more-inner">
-      <a class="project-link" href="https://github.com/IKGB105/IEEE-754-Calc-VHDL" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-              github.com/IKGB105/IEEE-754-Calc-VHDL
-            </a>
-      <div class="project-desc">Developed a single-precision (32-bit) IEEE-754 floating-point unit in VHDL as part of a team project. Collaborated on modular datapath design, integrating arithmetic units across team components. Implemented addition, subtraction, multiplication, and division. Handled normalization, rounding, and exception cases (NaN, overflow, underflow). Cross-validated hardware results with ARM Assembly implementations to ensure arithmetic correctness at low level.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="project card">
-      <button class="project-head" type="button" aria-expanded="false">
-        <div class="project-head-text">
-          <div class="module-tag">module: transistor_designer</div>
-          <div class="project-title">Transistor Designer Calculator</div>
-          <div class="project-tech">Python (GUI)</div>
-        </div>
-        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-      <div class="project-more">
-        <div class="project-more-inner">
-      <a class="project-link" href="https://github.com/IKGB105/transistor-designer-calculator" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-              github.com/IKGB105/transistor-designer-calculator
-            </a>
-      <div class="project-desc">A Python tool for designing and analyzing electronic circuits with various transistor types — supports parameter calculations and analysis to assist the design process.</div>
-      <div class="img-placeholder">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-              <span>App screenshot — placeholder</span>
-            </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="project card">
-      <button class="project-head" type="button" aria-expanded="false">
-        <div class="project-head-text">
-          <div class="module-tag">module: fft_upscale</div>
-          <div class="project-title">Py-FFT-Upscaling</div>
-          <div class="project-tech">Python (GUI)</div>
-        </div>
-        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-      <div class="project-more">
-        <div class="project-more-inner">
-      <a class="project-link" href="https://github.com/IKGB105/Py-FFT-Upscaling" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-              github.com/IKGB105/Py-FFT-Upscaling
-            </a>
-      <div class="project-desc">An FFT-based image upscaling tool with a GUI. Batch processes images, applies custom scaling factors, and generates PDF reports with upscaled results and FFT spectra.</div>
-      <div class="img-placeholder">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-              <span>Before / after image — placeholder</span>
-            </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="project card">
-      <button class="project-head" type="button" aria-expanded="false">
-        <div class="project-head-text">
-          <div class="module-tag">module: uni_coursework</div>
-          <div class="project-title">University FPGA / VHDL Coursework</div>
-          <div class="project-tech">VHDL / Xilinx ISE &amp; ISim / Gowin EDA</div>
-        </div>
-        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-      <div class="project-more">
-        <div class="project-more-inner">
-      <div class="project-desc">Academic digital design labs from coursework at UAA, across two FPGA toolchains — Xilinx ISE/ISim and Gowin EDA. Examples of what I built:</div>
-      <ul class="course-list">
-        <li>Made combinational logic designs: multiplexers, decoders, priority encoders, and a custom ALU</li>
-        <li>Built sequential logic circuits: D/JK flip-flops, counters, shift registers, and clock dividers</li>
-        <li>Designed finite state machines for control logic and sequence detection</li>
-        <li>Wrote testbenches and ran simulation-driven verification (ISim / Gowin simulator)</li>
-        <li>Synthesized and mapped designs to real FPGA hardware with pin/timing constraints</li>
-      </ul>
-      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;">
-        <a class="project-link" href="https://github.com/IKGB105/vhdl-xilinx-labs" target="_blank" rel="noopener" style="margin-bottom:0;">
-          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-          github.com/IKGB105/vhdl-xilinx-labs
-        </a>
-        <a class="project-link" href="https://github.com/IKGB105/vhdl-gowin-labs" target="_blank" rel="noopener" style="margin-bottom:0;">
-          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-          github.com/IKGB105/vhdl-gowin-labs
-        </a>
-      </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="project card">
-      <button class="project-head" type="button" aria-expanded="false">
-        <div class="project-head-text">
-          <div class="module-tag">module: complex_solver_mobile</div>
-          <div class="project-title">Complex Calc — Android App</div>
-          <div class="project-tech">React / Capacitor / Android</div>
-        </div>
-        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-      <div class="project-more">
-        <div class="project-more-inner">
-      <a class="project-link" href="https://github.com/IKGB105/Complex-System-Solver" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-              github.com/IKGB105/Complex-System-Solver
-            </a>
-      <div class="project-desc">Mobile port of Py-ComplexCalc for Android, built with React and Capacitor. Solves n×n linear systems with complex numbers and phasor notation, with a custom mobile keyboard, matrix transpose/inverse, real-time determinant display, and swipe-based solution history.</div>
-        </div>
-      </div>
-    </div>
-    </div>
-
-  </section>
-
-  <!-- ================= LANGUAGES ================= -->
-  <section id="languages">
-    <div class="pin-label"><span class="pin-square"></span>languages</div>
-    <div class="lang-grid">
-      <div class="lang-card">
-        <div class="lang-name">Spanish</div>
-        <div class="lang-level">Native</div>
-      </div>
-      <div class="lang-card">
-        <div class="lang-name">English</div>
-        <div class="lang-level">B2 — Cambridge Certified</div>
-        <a class="cert-thumb" href="images/cambridge-b2-certificate.png" target="_blank" rel="noopener">
-          <img src="images/cambridge-b2-certificate.png" alt="Cambridge English B2 certificate">
-          <span>View certificate &rarr;</span>
-        </a>
-      </div>
-    </div>
   </section>
 
   <section id="scope-section">
     <div class="pin-label"><span class="pin-square"></span>signal trace</div>
-    <!-- SIGNATURE ELEMENT: logic-analyzer style waveform panel -->
+    <!-- SIGNATURE ELEMENT: three-phase sine-PWM, as the inverter's timer generates it -->
     <div class="scope">
       <div class="scope-head">
-        <span>LOGIC_ANALYZER — CH0/CH1</span>
-        <span id="clkFreq">CLK = 8 MHz</span>
+        <span>SPWM — TIM1 CH1 / CH2 / CH3</span>
+        <span>120° APART · DEAD-TIME ON</span>
       </div>
       <div class="trace-row">
-        <span class="trace-name">CLK</span>
+        <span class="trace-name">PH_A</span>
         <svg class="trace-svg" viewBox="0 0 600 30" preserveAspectRatio="none">
-          <path d="M0,22 L0,8 L40,8 L40,22 L80,22 L80,8 L120,8 L120,22 L160,22 L160,8 L200,8 L200,22 L240,22 L240,8 L280,8 L280,22 L320,22 L320,8 L360,8 L360,22 L400,22 L400,8 L440,8 L440,22 L480,22 L480,8 L520,8 L520,22 L560,22 L560,8 L600,8"
-                fill="none" stroke="var(--signal)" stroke-width="2"/>
-          <line id="scanCursor" x1="0" y1="0" x2="0" y2="30" class="scanline"/>
+          <path id="refA" fill="none" stroke="var(--signal-dim)" stroke-width="1.5"/>
+          <path id="pwmA" fill="none" stroke="var(--signal)" stroke-width="1.6"/>
         </svg>
-        <span class="trace-readout">2.4V</span>
+        <span class="trace-readout" id="dutyA">50%</span>
       </div>
       <div class="trace-row">
-        <span class="trace-name">DATA</span>
+        <span class="trace-name">PH_B</span>
         <svg class="trace-svg" viewBox="0 0 600 30" preserveAspectRatio="none">
-          <path d="M0,22 L0,8 L75,8 L75,22 L150,22 L150,8 L225,8 L225,22 L300,22 L300,8 L375,8 L375,22 L450,22 L450,8 L525,8 L525,22 L600,22"
-                fill="none" stroke="var(--copper)" stroke-width="2"/>
+          <path id="refB" fill="none" stroke="var(--signal-dim)" stroke-width="1.5"/>
+          <path id="pwmB" fill="none" stroke="var(--copper)" stroke-width="1.6"/>
         </svg>
-        <span class="trace-readout" id="hexReadout">0x2F</span>
+        <span class="trace-readout" id="dutyB">50%</span>
+      </div>
+      <div class="trace-row">
+        <span class="trace-name">PH_C</span>
+        <svg class="trace-svg" viewBox="0 0 600 30" preserveAspectRatio="none">
+          <path id="refC" fill="none" stroke="var(--signal-dim)" stroke-width="1.5"/>
+          <path id="pwmC" fill="none" stroke="var(--text-dim)" stroke-width="1.6"/>
+        </svg>
+        <span class="trace-readout" id="dutyC">50%</span>
       </div>
     </div>
   </section>
@@ -1394,30 +1234,38 @@
 </div>
 
 <script>
-  // Scanning cursor across the CLK trace, with hex readout locked to the
-  // DATA segment currently under the cursor (was on an unrelated timer before)
+  // Three-phase sine-PWM: a triangle carrier compared against three
+  // sine references 120 degrees apart, the way the inverter's timer does it.
   (function(){
-    var cursor = document.getElementById('scanCursor');
-    var hex = document.getElementById('hexReadout');
-    if(!cursor) return;
-    var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if(prefersReduced) return;
-    var segmentValues = ['0x2F','0xA3','0x1C','0x7E','0x94','0x0B','0xD1','0x5A'];
-    var segmentWidth = 600 / segmentValues.length;
-    var x = 0;
-    var lastSegment = -1;
-    function animate(){
-      x = (x + 1.5) % 600;
-      cursor.setAttribute('x1', x);
-      cursor.setAttribute('x2', x);
-      var segment = Math.floor(x / segmentWidth);
-      if(hex && segment !== lastSegment){
-        lastSegment = segment;
-        hex.textContent = segmentValues[segment];
-      }
-      requestAnimationFrame(animate);
+    var W=600, H=30, TOP=6, BOT=24, CARRIERS=30;
+    var phases=[['A',0],['B',-2*Math.PI/3],['C',2*Math.PI/3]];
+    var els=phases.map(function(p){return {
+      ref:document.getElementById('ref'+p[0]), pwm:document.getElementById('pwm'+p[0]),
+      duty:document.getElementById('duty'+p[0]), ph:p[1]};});
+    if(!els[0].ref) return;
+    function tri(x){var u=(x/W*CARRIERS)%1; return u<0.5? 4*u-1 : 3-4*u;}
+    function draw(t){
+      els.forEach(function(e){
+        var ref='', pwm='', state=null, y;
+        for(var x=0;x<=W;x+=1){
+          var r=0.85*Math.sin(2*Math.PI*x/W + e.ph + t);
+          y=(H/2 - r*(H/2-TOP)).toFixed(1);
+          ref+=(x?'L':'M')+x+','+y;
+          var hi=r>tri(x);
+          if(state===null){pwm='M0,'+(hi?TOP:BOT); state=hi;}
+          else if(hi!==state){pwm+='L'+x+','+(state?TOP:BOT)+'L'+x+','+(hi?TOP:BOT); state=hi;}
+        }
+        pwm+='L'+W+','+(state?TOP:BOT);
+        e.ref.setAttribute('d',ref); e.pwm.setAttribute('d',pwm);
+        var d=50+50*0.85*Math.sin(e.ph+t);
+        if(e.duty) e.duty.textContent=Math.round(d)+'%';
+      });
     }
-    requestAnimationFrame(animate);
+    var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduced){draw(0); return;}
+    var t0=null;
+    function loop(ts){ if(t0===null) t0=ts; draw((ts-t0)/1000*0.9); requestAnimationFrame(loop); }
+    requestAnimationFrame(loop);
   })();
 
   // Expand/collapse project cards
